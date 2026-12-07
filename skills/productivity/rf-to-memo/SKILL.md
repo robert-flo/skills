@@ -17,6 +17,10 @@ Deja la entrada de la sesión en la bitácora de haku siguiendo su guía de memo
    - PRs e issues abiertos o actualizados de esos repos (`gh pr list`, `gh issue list`);
    - esta conversación, solo para la meta original.
 
-3. Crear la entrada siguiendo el flujo de `memos.md` tal cual: su ubicación, su formato y sus campos. Si el flujo no manda commitear, dejar el archivo sin commit y decirlo.
+3. Presentar en el chat el **borrador completo** (nombre de archivo, frontmatter y cuerpo) siguiendo `memos.md` y **detenerse a esperar la aprobación de Roberto** antes de escribir ningún archivo.
 
-4. Reportar la ruta de la entrada.
+4. Solo tras aprobación: escribir la entrada en `vault/memos/`, correr `make build` y asegurar que la vista previa local esté arriba (`make serve` en `http://localhost:1313` si no hay ya un servidor local escuchando en `8787` o `1313`). Dejar el archivo sin commit salvo aprobación explícita.
+
+5. Reportar siempre:
+   - la ruta de la entrada creada;
+   - el **link clicable para abrir el memo directamente en el navegador** (URL-encoded, p. ej. `http://localhost:1313/memos/<archivo-sin-md>/`).
