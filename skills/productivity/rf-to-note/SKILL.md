@@ -34,4 +34,6 @@ Convierte los resultados de una sesión de trabajo en una nota orientada al usua
 
 7. **Reportar siempre:**
    - la ruta del archivo creado;
-   - el **link clicable para abrir la nota directamente en el navegador** (URL-encoded, p. ej. `http://localhost:1313/en_US/notes/<archivo-sin-md>/`, y la URL pública en vivo si se desplegó).
+   - el **link clicable para abrir la nota directamente en el navegador** (URL-encoded, p. ej. `http://localhost:1313/en_US/notes/<archivo-sin-md>/`, y la URL pública en vivo si se desplegó);
+   - si la sesión también actualizó una skill, una línea con el formato `Skill actualizada: <skill> ...; commit <sha> en el repo de skills`;
+   - terminar la respuesta con el **link a la web en vivo** (producción) una vez desplegada, para que Roberto la abra en su navegador.
