@@ -23,4 +23,5 @@ Deja la entrada de la sesión en la bitácora de haku siguiendo su guía de memo
 
 5. Reportar siempre:
    - la ruta de la entrada creada;
-   - el **link clicable para abrir el memo directamente en el navegador** (URL-encoded, p. ej. `http://localhost:1313/memos/<archivo-sin-md>/`).
+   - el **link clicable para abrir el memo directamente en el navegador** (URL-encoded, p. ej. `http://localhost:1313/memos/<archivo-sin-md>/`);
+   - terminar la respuesta con el **link a la web en vivo** (producción) una vez desplegada, para que Roberto la abra en su navegador.
