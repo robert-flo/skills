@@ -1,6 +1,6 @@
 ---
 name: ro-spawn-bot
-description: "Create a new Grok Bot from a bot definition file (template.md) in a GitHub repo. Use when the user names a repo and template path and wants a bot created from it."
+description: "Create a new Grok Bot from a `template.md` in a GitHub repo."
 disable-model-invocation: true
 ---
 

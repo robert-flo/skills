@@ -1,0 +1,5 @@
+interface:
+  display_name: "Spawn Afinador"
+  short_description: "Create an Afinador Grok Bot"
+policy:
+  allow_implicit_invocation: false
