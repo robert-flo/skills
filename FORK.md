@@ -16,7 +16,7 @@ Inspired by [Matt Pocock's post on X](https://x.com/mattpocockuk/status/21050226
 
 ## Naming convention
 
-My own skills (not from upstream) use the `ro-` prefix, e.g. `ro-restate-goals`, `ro-post-session-review`, `ro-show-me`. Upstream skills keep their names even when I modify them.
+My own skills (not from upstream) use the `ro-` prefix, e.g. `ro-restate-goals`, `ro-post-session-review`, `ro-show-me`, `ro-to-memo`, `ro-to-note`. Upstream skills keep their names even when I modify them.
 
 ---
 
