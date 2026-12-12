@@ -1,6 +1,6 @@
 # Guía de notas customer-facing (`vault/notes/`)
 
-Fuente de verdad para `/rf-to-note` en los vaults públicos de **kaku** (`kaku-app/vault`) y **haku** (`haku-os/haku`). Aplica solo a notas de cara al usuario final: las entradas de bitácora interna viven en `vault/memos/` y siguen `docs/memos.md`.
+Fuente de verdad para `/ro-to-note` en los vaults públicos de **kaku** (`kaku-app/vault`) y **haku** (`haku-os/haku`). Aplica solo a notas de cara al usuario final: las entradas de bitácora interna viven en `vault/memos/` y siguen `docs/memos.md`.
 
 ## Qué es una nota
 

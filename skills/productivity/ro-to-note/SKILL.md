@@ -1,10 +1,10 @@
 ---
-name: rf-to-note
-description: "Aterrizar una sesión de trabajo en una nota customer-facing en el vault de kaku o haku. Usar solo cuando Roberto la invoque a mano con /rf-to-note."
+name: ro-to-note
+description: "Aterrizar una sesión de trabajo en una nota customer-facing en el vault de kaku o haku. Usar solo cuando Roberto la invoque a mano con /ro-to-note."
 disable-model-invocation: true
 ---
 
-# rf-to-note
+# ro-to-note
 
 Convierte los resultados de una sesión de trabajo en una nota orientada al usuario final (instalación, onboarding o nueva funcionalidad) lista para publicar en el vault de `kaku` o `haku`.
 

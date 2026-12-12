@@ -1,10 +1,10 @@
 ---
-name: rf-to-memo
-description: "Cerrar una sesión de trabajo dejando su entrada de bitácora en haku. Usar solo cuando Roberto la invoque a mano con /rf-to-memo."
+name: ro-to-memo
+description: "Cerrar una sesión de trabajo dejando su entrada de bitácora en haku. Usar solo cuando Roberto la invoque a mano con /ro-to-memo."
 disable-model-invocation: true
 ---
 
-# rf-to-memo
+# ro-to-memo
 
 Deja la entrada de la sesión en la bitácora de haku siguiendo su guía de memos.
 
