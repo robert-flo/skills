@@ -1,0 +1,5 @@
+interface:
+  display_name: "Spawn Bot"
+  short_description: "Create a Grok Bot from a GitHub template.md"
+policy:
+  allow_implicit_invocation: false
