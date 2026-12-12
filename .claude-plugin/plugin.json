@@ -48,6 +48,8 @@
     "./skills/productivity/ro-spawn-afina",
     "./skills/productivity/ro-spawn-bot",
     "./skills/productivity/ro-spawn-lead",
+    "./skills/productivity/ro-to-memo",
+    "./skills/productivity/ro-to-note",
     "./skills/productivity/teach",
     "./skills/productivity/to-questionnaire",
     "./skills/productivity/wait-what",
