@@ -90,7 +90,9 @@ Off the main flow entirely.
 - **`/wizard`** is for the steps only a **human** can take: provisioning infrastructure, setting up credentials or CI secrets, clicking through an unfamiliar third-party dashboard, running a one-off migration or cutover. It generates an interactive bash script that opens each URL, captures each value, and writes it into `.env` and GitHub secrets, so the procedure stops being something you re-explain to an agent every time. Model-invoked, so the agent reaches for it the moment it hits a wall only you can pass. If the agent could just do it itself, it should; this is for where a human is genuinely in the loop.
 - **`/wait-what`** is the corrective for a message that didn't land. Use it mid-conversation, inside any other skill, and the agent re-pitches what it just said with the context you were missing, in plain English, using the `GLOSSARY.md` vocabulary. It works after the fact; `/grill-with-docs` is the upfront cure, because a shared language agreed early is what stops the jargon arriving at all.
 - **`/ro-restate-goals`**: restate the user's goals and problem in plain language before acting, stopping for a short confirmation before starting any work.
+- **`/ro-spawn-afina`**: create an Afinador Grok Bot from `robert-flo/HR-ENGLEAD` `afinador/template.md`. You type it; the agent will not spawn a bot on its own.
 - **`/ro-spawn-bot`**: create a new Grok Bot from a `template.md` in a GitHub repo. You type it; the agent will not spawn a bot on its own.
+- **`/ro-spawn-lead`**: create an Engineering Lead Grok Bot from `robert-flo/HR-ENGLEAD` `template.md`. You type it; the agent will not spawn a bot on its own.
 - **`/teach`**: learn a concept over multiple sessions, using the current directory as a stateful workspace.
 - **`/writing-for-agents`** is the reference for writing documents agents consume: skills, AGENTS.md, pointed-at docs.
 
