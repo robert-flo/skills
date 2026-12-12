@@ -1,0 +1,5 @@
+interface:
+  display_name: "Spawn Engineering Lead"
+  short_description: "Create an Engineering Lead Grok Bot"
+policy:
+  allow_implicit_invocation: false

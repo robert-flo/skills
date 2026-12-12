@@ -12,7 +12,9 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 - **[rf-to-note](./rf-to-note/SKILL.md)**: Turn a work session into a customer-facing guide or feature note in the kaku or haku vault.
 - **[ro-post-session-review](./ro-post-session-review/SKILL.md)**: At the end of a work session, critically review what changed, what is missing, ranked next steps, hindsight, and bold ideas, then ask what to do next.
 - **[ro-show-me](./ro-show-me/SKILL.md)**: Help the user understand the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts.
-- **[ro-spawn-bot](./ro-spawn-bot/SKILL.md)**: Create a new Grok Bot from a bot definition file (`template.md`) in a GitHub repo.
+- **[ro-spawn-afina](./ro-spawn-afina/SKILL.md)**: Create an Afinador Grok Bot from `robert-flo/HR-ENGLEAD` `afinador/template.md`.
+- **[ro-spawn-bot](./ro-spawn-bot/SKILL.md)**: Create a new Grok Bot from a `template.md` in a GitHub repo.
+- **[ro-spawn-lead](./ro-spawn-lead/SKILL.md)**: Create an Engineering Lead Grok Bot from `robert-flo/HR-ENGLEAD` `template.md`.
 - **[teach](./teach/SKILL.md)**: Teach the user a new skill or concept over multiple sessions, using the current directory as a stateful teaching workspace.
 - **[to-questionnaire](./to-questionnaire/SKILL.md)**: Turn a decision you can't answer alone into a Markdown questionnaire for the one person who can (filled in async, or together over a meeting).
 - **[wait-what](./wait-what/SKILL.md)**: Fire this the moment a message doesn't land. The agent re-pitches it with the context you're missing, in plain English, using your `GLOSSARY.md` vocabulary.
