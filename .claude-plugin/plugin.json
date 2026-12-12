@@ -45,6 +45,7 @@
     "./skills/productivity/ro-post-session-review",
     "./skills/productivity/ro-restate-goals",
     "./skills/productivity/ro-show-me",
+    "./skills/productivity/ro-spawn-bot",
     "./skills/productivity/teach",
     "./skills/productivity/to-questionnaire",
     "./skills/productivity/wait-what",
