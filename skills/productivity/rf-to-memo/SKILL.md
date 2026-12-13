@@ -26,4 +26,6 @@ Deja la entrada de la sesión en la bitácora de haku siguiendo su guía de memo
 6. Reportar siempre:
    - la ruta de la entrada creada;
    - el **link clicable para abrir el memo directamente en el navegador** (URL-encoded, p. ej. `http://localhost:1313/memos/<archivo-sin-md>/`);
-   - **terminar SIEMPRE la respuesta con el link a la web real en producción** (base `https://haku.25asab015.workers.dev`, URL-encoded igual que el local, p. ej. `https://haku.25asab015.workers.dev/memos/<archivo-sin-md>/`), nunca con el link local, para que Roberto abra el memo publicado en su navegador.
+   - el **último link de la respuesta es el de producción** (base `https://haku.25asab015.workers.dev`, URL-encoded igual que el local, p. ej. `https://haku.25asab015.workers.dev/memos/<archivo-sin-md>/`), nunca el local, para que Roberto abra el memo publicado en su navegador.
+
+7. **Servidor local.** Cuando el deploy terminó y la URL de producción responde, preguntale a Roberto si quiere que apagues el servidor de desarrollo local (el que escucha en `1313` o en `8787`). No lo apagues hasta que diga que sí. Si dice que sí, apagá solo ese proceso de vista previa.
