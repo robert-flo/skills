@@ -12,12 +12,13 @@ Deja la entrada de la sesión en la bitácora de haku siguiendo su guía de memo
 
 1. Leer completo `/z-home-repos/repos/haku/master/docs/memos.md`, la fuente de verdad del flujo. Si no existe o no se puede leer, parar y decirlo en una línea.
 
-2. Juntar los cambios de esta sesión desde evidencia, no de memoria:
-   - `git log` y `git diff` de cada repo tocado (incluye lo no commiteado);
-   - PRs e issues abiertos o actualizados de esos repos (`gh pr list`, `gh issue list`);
-   - esta conversación, solo para la meta original.
+2. Juntar los cambios de **toda la sesión completa** desde evidencia, no de memoria y **no solo el cambio más reciente**:
+   - revisar toda la conversación desde el inicio (incluido el resumen de contexto si hubo compactación) y contrastar contra la última entrada ya publicada en `vault/memos/` para no omitir decisiones tempranas de una sesión larga;
+   - `git log` y `git diff` de cada repo tocado a lo largo de toda la sesión (incluye lo no commiteado);
+   - PRs, issues y releases abiertos o actualizados de todos esos repos (`gh pr list`, `gh issue list`, `gh release list`).
+   - Si la sesión larga acumuló varias decisiones arquitectónicas independientes, cubrirlas todas explícitamente (proponiendo entradas separadas `sesion-N`, `sesion-(N+1)` según el principio de una idea central por memo en `memos.md`, o una sola entrada con secciones diferenciadas si forman parte de la misma decisión).
 
-3. Presentar en el chat el **borrador completo** (nombre de archivo, frontmatter y cuerpo) siguiendo `memos.md` y **detenerse a esperar la aprobación de Roberto** antes de escribir ningún archivo.
+3. Presentar en el chat el **borrador completo** (nombre de archivo, frontmatter y cuerpo de cada entrada propuesta) siguiendo `memos.md` y **detenerse a esperar la aprobación de Roberto** antes de escribir ningún archivo.
 
 4. Solo tras aprobación: escribir la entrada en `vault/memos/`, correr `make build` y asegurar que la vista previa local esté arriba (`make serve` en `http://localhost:1313` si no hay ya un servidor local escuchando en `8787` o `1313`). Dejar el archivo sin commit salvo aprobación explícita.
 
