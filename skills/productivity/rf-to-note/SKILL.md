@@ -16,11 +16,13 @@ Convierte los resultados de una sesión de trabajo en una nota orientada al usua
 
 2. **Leer la guía de estilo.** Leé completo [`NOTES-GUIDE.md`](./NOTES-GUIDE.md) junto a este archivo. Si no existe o no se puede leer, pará y decilo en una línea.
 
-3. **Juntar evidencia real de la sesión** (nunca de memoria):
-   - `git log` y `git diff` de cada repo tocado (incluye cambios sin commitear);
-   - PRs, issues y releases abiertos o actualizados (`gh pr list`, `gh issue list`, `gh release list`);
+3. **Juntar evidencia real de toda la sesión completa** (nunca de memoria y **no solo el cambio más reciente**):
+   - revisar toda la conversación desde el inicio (incluido el resumen de contexto si hubo compactación) para capturar todas las decisiones y entregables relevantes de una sesión larga;
+   - `git log` y `git diff` de cada repo tocado a lo largo de la sesión (incluye cambios sin commitear);
+   - PRs, issues y releases abiertos o actualizados de todos esos repos (`gh pr list`, `gh issue list`, `gh release list`);
    - comandos, rutas y salidas reales verificadas en esta conversación;
    - notas existentes en `<vault>/vault/notes/` para no duplicar temas ni desalinear el frontmatter.
+   - Si la sesión larga dejó varios entregables o decisiones independientes orientados al usuario final, listarlos todos y proponer si van en una nota unificada o en notas separadas antes de omitir partes de la sesión.
 
 4. **Alinear huecos (solo si faltan).** Si la audiencia objetivo (perfil técnico y sistema operativo), el alcance exacto (qué entra y qué queda fuera) o las precondiciones no quedaron resueltos en la sesión, hacé de 1 a 3 preguntas cortas con tu opción recomendada marcada y esperá respuesta. Si ya está todo claro, pasá directo al paso 5.
 
