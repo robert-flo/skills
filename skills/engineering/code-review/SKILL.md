@@ -22,6 +22,8 @@ The diff is `git diff --merge-base <fixed-point>` plus the untracked files (`git
 
 Before going further, confirm the fixed point resolves (`git rev-parse <fixed-point>`) and the diff is non-empty. A bad ref or empty diff should fail here, not inside two parallel sub-agents.
 
+Capture the diff once, into a scratch file: the tracked diff, then each untracked file. Both sub-agents get that file's path, so neither runs git or requests the same diff again.
+
 ### 2. Identify the spec source
 
 Look for the originating spec, in this order:
@@ -31,9 +33,13 @@ Look for the originating spec, in this order:
 3. A spec file under `docs/`, `specs/`, or `.scratch/` matching the branch name or feature.
 4. If nothing is found, ask the user where the spec is. If they say there isn't one, the **Spec** sub-agent will skip and report "no spec available".
 
-### 3. Identify the standards sources
+Read the spec and pull out its acceptance criteria: the checklist of what counts as done, or its requirements list when it has no explicit criteria. When there is a spec, both sub-agents receive it and those criteria.
 
-Search the repo for every file that documents how code should be written. When `CODING_STANDARDS.md` or `CONTRIBUTING.md` exists, it must be on the list.
+### 3. Gather the standards
+
+Read the repo's standards sources yourself, once: every file that documents how code should be written. When `CODING_STANDARDS.md` or `CONTRIBUTING.md` exists, it must be on the list.
+
+Turn what they say into a short checklist, one rule per line, each citing the file it comes from. The Standards sub-agent receives that checklist; it never searches or explores the repo for standards files.
 
 On top of whatever the repo documents, the Standards axis always carries the **smell baseline** below: a fixed set of Fowler code smells (_Refactoring_, ch.3) that applies even when a repo documents nothing. Two rules bind it:
 
@@ -59,16 +65,23 @@ Each smell reads *what it is* → *how to fix*; match it against the diff:
 
 Issue both sub-agent calls together, in the foreground, and aggregate the reports they return.
 
+Both prompts open with the same reading rules:
+
+- Review from what the prompt gives you: the diff file, the commit list, the spec and its acceptance criteria.
+- Do not read files outside the diff. The only exception is a targeted line range of a file that appears in the diff (`sed -n 'A,Bp' path`), when a hunk needs surrounding context.
+- Never read a large file whole, and never fetch the diff again.
+
 **Standards sub-agent prompt** should include:
 
-- Both diff commands and the commit list.
-- The list of standards-source files you found in step 3, **plus the smell baseline from step 3** pasted in full (the sub-agent has no other access to it).
+- The path to the captured diff and the commit list.
+- The spec and its acceptance criteria, as context only: this axis is still the standards.
+- The standards checklist from step 3, **plus the smell baseline from step 3** pasted in full (the sub-agent has no other access to it).
 - The brief: "Report, per file/hunk where relevant, (a) every place the diff violates a documented standard: cite the standard (file + the rule); and (b) any baseline smell you spot: name it and quote the hunk. Distinguish hard violations from judgement calls: documented-standard breaches can be hard, but baseline smells are always judgement calls, and a documented repo standard overrides the baseline. Skip anything tooling enforces. Under 400 words."
 
 **Spec sub-agent prompt** should include:
 
-- Both diff commands and the commit list.
-- The path or fetched contents of the spec.
+- The path to the captured diff and the commit list.
+- The spec and its acceptance criteria.
 - The brief: "Report: (a) requirements the spec asked for that are missing or partial; (b) behaviour in the diff that wasn't asked for (scope creep); (c) requirements that look implemented but where the implementation looks wrong. Quote the spec line for each finding. Under 400 words."
 
 If the spec is missing, skip the Spec sub-agent and note this in the final report.

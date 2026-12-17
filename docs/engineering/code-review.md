@@ -4,6 +4,8 @@
 
 The skill never merges or re-ranks the two axes. The report ends with a worst issue *per axis* and declines to name a single winner across them. A change can pass one axis and fail the other. Code that follows every convention but implements the wrong thing passes Standards and fails Spec. Code that does exactly what the [ticket](https://www.aihero.dev/ai-coding-dictionary/ticket) asked but breaks the repo's conventions does the reverse. A blended verdict lets the passing axis hide the failing one.
 
+Each sub-agent reviews from what it is handed: the captured diff, the commit list, the spec and its acceptance criteria. It reads nothing outside the diff, with one exception: a targeted line range of a file that appears in the diff, when a hunk needs surrounding context. The skill reads your standards itself and passes them to the Standards sub-agent as a checklist, so that sub-agent never goes looking for them.
+
 ## When to reach for it
 
 Type `/code-review`, or the agent reaches for it automatically when you ask to review a branch, a PR, work in progress, or anything "since X".
@@ -21,7 +23,7 @@ You must supply the fixed point. If you do not, the skill asks for one rather th
 
 ## Prerequisites
 
-The Standards axis needs nothing. It reads whatever the repo documents (`CODING_STANDARDS.md`, `CONTRIBUTING.md`, and the like) and falls back on a built-in baseline when the repo documents nothing.
+The Standards axis needs nothing. The skill reads whatever the repo documents (`CODING_STANDARDS.md`, `CONTRIBUTING.md`, and the like), turns it into a checklist for the sub-agent, and the sub-agent falls back on a built-in baseline when the repo documents nothing.
 
 The Spec axis needs a spec to exist and be findable. It looks in this order:
 
@@ -83,6 +85,7 @@ Yes. It reviews everything since the merge-base with your fixed point: commits, 
 ## It's working if
 
 - It refuses to start on a bad ref or an empty diff, before any sub-agent is spawned.
+- Both sub-agent prompts carry the diff, the commit list and the spec, and neither explores the repo beyond a targeted line range of a file in the diff.
 - The report arrives as two separate blocks under `## Standards` and `## Spec`, not one merged list.
 - Every Standards finding names either a rule in one of your repo's files or one of the twelve smells, with the hunk quoted; every Spec finding quotes a line of the spec.
 - The closing summary gives a worst issue per axis and declines to pick an overall winner.
