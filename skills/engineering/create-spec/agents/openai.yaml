@@ -1,0 +1,5 @@
+---
+interface:
+  display_name: "Create Spec"
+  short_description: "Write a technical spec grounded in research"
+---
