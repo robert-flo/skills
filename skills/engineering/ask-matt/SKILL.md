@@ -22,7 +22,7 @@ The route most work travels. You have an idea and want it built.
    - **`/prototype`** to answer the question with throwaway code,
    - **`/handoff`** back what you learned, and reference it from the original idea thread.
 3. **Branch: is this a multi-session build?**
-   - **Yes** → **`/to-spec`** (turn the thread into a spec), then **`/to-tickets`** to split it into tracer-bullet tickets, each declaring its **blocking edges**. Then work the tickets one of two ways:
+   - **Yes** → **`/to-spec`** (turn the thread into a spec), then **`/to-tickets`** to split it into tracer-bullet tickets, each declaring its **blocking edges**. If the spec belongs in the repo as a design document instead of the issue tracker, use **`/create-spec`**: it researches the codebase first and writes a numbered RFC under `specs/`, shaped around the program's entrypoints. Then work the tickets one of two ways:
      - **`/implement`** per ticket, **`/clear`ing context between each one**. On a local tracker that's one file per ticket under `.scratch/<feature>/issues/`, worked blockers-first by hand; on a real tracker the edges become native blocking links, so any ticket whose blockers are done can be grabbed. Each run needs only its ticket and the spec, so the last one's context is disposable.
      - **`/implement-spec`** for the whole spec in one run. It reads the tickets as a **task graph**, runs implementer subagents across the ready **frontier** in parallel, and lands everything on one **integration branch**. Reach for it when you'd rather orchestrate the build than drive each ticket yourself.
    - **No** → **`/implement`** right here, in the same context window.
@@ -95,6 +95,8 @@ Off the main flow entirely.
 - **`/ro-spawn-lead`**: create an Engineering Lead Grok Bot from `robert-flo/HR-ENGLEAD` `template.md`. You type it; the agent will not spawn a bot on its own.
 - **`/teach`**: learn a concept over multiple sessions, using the current directory as a stateful workspace.
 - **`/writing-for-agents`** is the reference for writing documents agents consume: skills, AGENTS.md, pointed-at docs.
+- **`/impeccable`** is for interface work: critique, redesign, polish, accessibility, responsive behavior and design-system capture. Reach for it when the problem is the UI, not the logic.
+- **`/show-me`** explains a topic visually: diagrams, call trees, diffs, or a focused HTML artifact. Use it when prose is the wrong medium.
 
 ## Precondition
 
