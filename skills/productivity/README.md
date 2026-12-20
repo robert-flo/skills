@@ -26,3 +26,4 @@ Model- or user-reachable (rich trigger phrasing so the model can reach for them)
 - **[grilling](./grilling/SKILL.md)**: Interview the user relentlessly about a plan, decision, or idea until every branch of the design tree is resolved.
 - **[ro-restate-goals](./ro-restate-goals/SKILL.md)**: Restate the user's goals and problem before acting, stopping for a short confirmation before starting work.
 - **[writing-for-agents](./writing-for-agents/SKILL.md)**: Writing documents for agents: skills, AGENTS.md/CLAUDE.md, and any doc an agent reaches by a pointer.
+- **[show-me](./show-me/SKILL.md)**: Explain the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts.
