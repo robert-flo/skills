@@ -1,0 +1,5 @@
+interface:
+  display_name: "Spawn Planeador"
+  short_description: "Create a Planeador Grok Bot"
+policy:
+  allow_implicit_invocation: false
