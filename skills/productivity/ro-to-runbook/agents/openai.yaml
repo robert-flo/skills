@@ -1,0 +1,5 @@
+interface:
+  display_name: "RO to Runbook"
+  short_description: "Crear o actualizar un runbook vivo con Mermaid y MOC en haku"
+policy:
+  allow_implicit_invocation: false

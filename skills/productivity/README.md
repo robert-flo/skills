@@ -13,7 +13,8 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 - **[ro-spawn-bot](./ro-spawn-bot/SKILL.md)**: Create a new Grok Bot from a `template.md` in a GitHub repo.
 - **[ro-spawn-lead](./ro-spawn-lead/SKILL.md)**: Create an Engineering Lead Grok Bot from `robert-flo/HR-ENGLEAD` `template.md`.
 - **[ro-to-memo](./ro-to-memo/SKILL.md)**: At the end of a session, gather its changes from evidence and write the memo entry in haku following its memos guide.
-- **[ro-to-note](./ro-to-note/SKILL.md)**: Turn a work session into a customer-facing guide or feature note in the kaku or haku vault.
+- **[ro-to-note](./ro-to-note/SKILL.md)**: Turn a work session into a customer-facing guide or feature note in the haku vault.
+- **[ro-to-runbook](./ro-to-runbook/SKILL.md)**: Create or update a living architecture and operations runbook with Mermaid diagrams and MOCs in the haku vault.
 - **[teach](./teach/SKILL.md)**: Teach the user a new skill or concept over multiple sessions, using the current directory as a stateful teaching workspace.
 - **[to-questionnaire](./to-questionnaire/SKILL.md)**: Turn a decision you can't answer alone into a Markdown questionnaire for the one person who can (filled in async, or together over a meeting).
 - **[wait-what](./wait-what/SKILL.md)**: Fire this the moment a message doesn't land. The agent re-pitches it with the context you're missing, in plain English, using your `GLOSSARY.md` vocabulary.

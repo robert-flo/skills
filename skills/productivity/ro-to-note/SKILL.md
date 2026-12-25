@@ -1,18 +1,16 @@
 ---
 name: ro-to-note
-description: "Aterrizar una sesión de trabajo en una nota customer-facing en el vault de kaku o haku. Usar solo cuando Roberto la invoque a mano con /ro-to-note."
+description: "Aterrizar una sesión de trabajo en una nota customer-facing en el vault de haku. Usar solo cuando Roberto la invoque a mano con /ro-to-note."
 disable-model-invocation: true
 ---
 
 # ro-to-note
 
-Convierte los resultados de una sesión de trabajo en una nota orientada al usuario final (instalación, onboarding o nueva funcionalidad) lista para publicar en el vault de `kaku` o `haku`.
+Convierte los resultados de una sesión de trabajo en una nota orientada al usuario final (instalación, onboarding o nueva funcionalidad) lista para publicar en el **Cuaderno canónico** `haku-os/haku`. Para runbooks internos de arquitectura y operación (con Mermaid y MOCs), usá `/ro-to-runbook`.
 
 ## Pasos
 
-1. **Elegir el vault destino.** Antes de redactar o leer evidencia, preguntá a Roberto en cuál de los dos vaults va la nota y esperá su respuesta (saltá este paso solo si ya nombró el vault al invocar la skill):
-   - **`kaku`**: `/z-home-repos/repos/kaku-app-vault/vault/master` (repo `kaku-app/vault`, rama `master`, sitio `https://kaku.25asab015.workers.dev/en_US/`)
-   - **`haku`**: `/z-home-repos/repos/haku/master` (repo `haku-os/haku`, rama `master`, sitio `https://haku.25asab015.workers.dev/en_US/`)
+1. **Ubicar el vault canónico `haku`.** Todo se publica en `haku-os/haku` (rama `master`, sitio `https://haku.25asab015.workers.dev/en_US/`; en PC: `/z-home-repos/repos/haku/master` o worktree activo; en la nube: clon local de `haku-os/haku`).
 
 2. **Leer la guía de estilo.** Leé completo [`NOTES-GUIDE.md`](./NOTES-GUIDE.md) junto a este archivo. Si no existe o no se puede leer, pará y decilo en una línea.
 
@@ -32,7 +30,7 @@ Convierte los resultados de una sesión de trabajo en una nota orientada al usua
    - Escribir la nota en `<vault>/vault/notes/<título>.md`.
    - Compilar el sitio en `<vault>` (`make build` si existe `Makefile`, o `npm run build` / `./.daybook/bin/daybook build`) y verificar que la página generada exista en `public/en_US/notes/`.
    - Asegurar que haya una vista previa local arriba (`make serve` o `./.daybook/bin/daybook serve` en `http://localhost:1313` si nada escucha ya en `8787` o `1313`).
-   - Dejar el archivo sin commit, PR ni deploy salvo aprobación explícita. Si Roberto pide publicar (`push`, `merge` o `deploy`), usar rama auxiliar, PR, squash merge con `--match-head-commit` y el deploy del Worker del vault elegido.
+   - Dejar el archivo sin commit, PR ni deploy salvo aprobación explícita. Si Roberto pide publicar (`push`, `merge` o `deploy`), usar rama auxiliar, PR, squash merge con `--match-head-commit` y el deploy del Worker de `haku`.
 
 7. **Reportar siempre:**
    - la ruta del archivo creado;

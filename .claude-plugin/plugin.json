@@ -51,6 +51,7 @@
     "./skills/productivity/ro-spawn-lead",
     "./skills/productivity/ro-to-memo",
     "./skills/productivity/ro-to-note",
+    "./skills/productivity/ro-to-runbook",
     "./skills/productivity/teach",
     "./skills/productivity/to-questionnaire",
     "./skills/productivity/wait-what",

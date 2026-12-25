@@ -1,6 +1,6 @@
 # Guía de notas customer-facing (`vault/notes/`)
 
-Fuente de verdad para `/ro-to-note` en los vaults públicos de **kaku** (`kaku-app/vault`) y **haku** (`haku-os/haku`). Aplica solo a notas de cara al usuario final: las entradas de bitácora interna viven en `vault/memos/` y siguen `docs/memos.md`.
+Fuente de verdad para `/ro-to-note` en el vault público y **Cuaderno canónico** `haku-os/haku`. Aplica solo a notas de cara al usuario final: las entradas de bitácora interna viven en `vault/memos/` (`docs/memos.md`, `/ro-to-memo`) y los runbooks de arquitectura y operación siguen `/ro-to-runbook`.
 
 ## Qué es una nota
 
@@ -37,7 +37,7 @@ Organizá la nota por bloques lógicos del recorrido del usuario, nunca un bloqu
 
 ## Privacidad (vaults públicos)
 
-Tanto `kaku` como `haku` se publican en Internet:
+`haku-os/haku` se publica en Internet:
 
 - Enlazar solo repositorios, releases y recursos públicos.
 - Omitir nombres, URLs, PRs e inventarios de repositorios privados (`HR-*`, repos de datos privados), secretos, tokens o rutas personales ajenas al procedimiento acordado.
@@ -61,7 +61,7 @@ lang: en_US
 
 ## Checklist final
 
-- [ ] ¿Se eligió explícitamente el vault (`kaku` o `haku`)?
+- [ ] ¿Se confirmó que la pieza es una nota customer-facing en `haku-os/haku` (y no un memo ni un runbook de `/ro-to-runbook`)?
 - [ ] ¿El primer párrafo deja claro qué obtiene el usuario final?
 - [ ] ¿Cada paso tiene explicación humana, comandos reales verificados y «Cómo comprobar que funcionó»?
 - [ ] ¿Se evitó cualquier enlace o nombre de repositorio privado o secreto?
