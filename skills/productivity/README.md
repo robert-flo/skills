@@ -9,9 +9,9 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 - **[grill-me](./grill-me/SKILL.md)**: Get relentlessly interviewed about a plan or design until every branch of the design tree is resolved.
 - **[handoff](./handoff/SKILL.md)**: Compact the current conversation into a handoff document so another agent can continue the work.
 - **[ro-post-session-review](./ro-post-session-review/SKILL.md)**: At the end of a work session, critically review what changed, what is missing, ranked next steps, hindsight, and bold ideas, then ask what to do next.
-- **[ro-spawn-afina](./ro-spawn-afina/SKILL.md)**: Create an Afinador Grok Bot from `robert-flo/HR-ENGLEAD` `afinador/template.md`.
 - **[ro-spawn-bot](./ro-spawn-bot/SKILL.md)**: Create a new Grok Bot from a `template.md` in a GitHub repo.
 - **[ro-spawn-lead](./ro-spawn-lead/SKILL.md)**: Create an Engineering Lead Grok Bot from `robert-flo/HR-ENGLEAD` `template.md`.
+- **[ro-spawn-planeador](./ro-spawn-planeador/SKILL.md)**: Create a Planeador Grok Bot from `robert-flo/HR-ENGLEAD` `planeador-bot.md`.
 - **[ro-to-memo](./ro-to-memo/SKILL.md)**: At the end of a session, gather its changes from evidence and write the memo entry in haku following its memos guide.
 - **[ro-to-note](./ro-to-note/SKILL.md)**: Turn a work session into a customer-facing guide or feature note in the haku vault.
 - **[ro-to-runbook](./ro-to-runbook/SKILL.md)**: Create or update a living architecture and operations runbook with Mermaid diagrams and MOCs in the haku vault.
