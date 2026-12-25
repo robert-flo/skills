@@ -35,7 +35,7 @@ Organizá la nota por bloques lógicos del recorrido del usuario, nunca un bloqu
 - Explicar el porqué en una frase antes de pedir un comando; evitar muros de teoría.
 - Comandos, rutas, nombres de paquetes y salidas reales: verificar cada dato en el entorno o en el código, nunca adivinar.
 
-## Privacidad (vaults públicos)
+## Privacidad (vault público)
 
 `haku-os/haku` se publica en Internet:
 

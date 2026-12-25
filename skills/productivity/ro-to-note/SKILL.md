@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # ro-to-note
 
-Convierte los resultados de una sesión de trabajo en una nota orientada al usuario final (instalación, onboarding o nueva funcionalidad) lista para publicar en el **Cuaderno canónico** `haku-os/haku`. Para runbooks internos de arquitectura y operación (con Mermaid y MOCs), usá `/ro-to-runbook`.
+Convierte los resultados de una sesión de trabajo en una nota orientada al usuario final (instalación, onboarding o nueva funcionalidad) lista para publicar en el **Cuaderno canónico** `haku-os/haku`. Para runbooks de arquitectura y operación (con Mermaid y MOCs), usá `/ro-to-runbook`.
 
 ## Pasos
 

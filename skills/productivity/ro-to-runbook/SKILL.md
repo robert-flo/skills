@@ -39,10 +39,10 @@ Crea o actualiza en sitio un **Runbook** vivo de arquitectura y operación (con 
    - En PC, asegurate de que haya una vista previa local arriba (`make dev` en `http://localhost:8787` o `make serve` en `http://localhost:1313`) si nada escucha ya en esos puertos.
    - Dejá el archivo sin commit, PR ni deploy salvo aprobación explícita.
 
-6. **Publicar (cuando Roberto pida PR, merge o deploy):**
-   - Abrí PR a `master` sin firma de herramientas ni `Co-authored-by` de agentes.
-   - Mergeá con squash usando `--delete-branch --match-head-commit <sha>`.
-   - Confirmá el despliegue en `https://haku.25asab015.workers.dev/en_US/notes/<ruta-url-encoded>/` (en PC, si Cloudflare Workers Builds no despliega automático, corré `make deploy CONFIRM=1`).
+6. **Publicar (ejecutá únicamente la acción que Roberto pida):**
+   - **Si pide PR:** abrí el PR a `master` sin firma de herramientas ni `Co-authored-by` de agentes, y frená sin mergear.
+   - **Si pide merge:** mergeá con squash usando `--delete-branch --match-head-commit <sha>` solo con checks en verde y aprobación vigente.
+   - **Si pide deploy (o tras mergear):** confirmá el despliegue en `https://haku.25asab015.workers.dev/en_US/notes/<ruta-url-encoded>/` (en PC, si Cloudflare Workers Builds no despliega automático, corré `make deploy CONFIRM=1`).
 
 7. **Reportar siempre:**
    - la ruta de cada archivo creado o actualizado;
