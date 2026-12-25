@@ -93,6 +93,9 @@ Off the main flow entirely.
 - **`/ro-spawn-afina`**: create an Afinador Grok Bot from `robert-flo/HR-ENGLEAD` `afinador/template.md`. You type it; the agent will not spawn a bot on its own.
 - **`/ro-spawn-bot`**: create a new Grok Bot from a `template.md` in a GitHub repo. You type it; the agent will not spawn a bot on its own.
 - **`/ro-spawn-lead`**: create an Engineering Lead Grok Bot from `robert-flo/HR-ENGLEAD` `template.md`. You type it; the agent will not spawn a bot on its own.
+- **`/ro-to-memo`**: close a work session by writing its chronological decision log entry in `haku-os/haku` (`vault/memos/`). You type it; the agent will not publish a memo on its own.
+- **`/ro-to-note`**: turn a work session into a customer-facing setup or feature guide in `haku-os/haku` (`vault/notes/`). You type it; the agent will not publish a note on its own.
+- **`/ro-to-runbook`**: create or update a living architecture and operations runbook with Mermaid diagrams and MOCs in `haku-os/haku` (`vault/notes/`). You type it; the agent will not write a runbook on its own.
 - **`/teach`**: learn a concept over multiple sessions, using the current directory as a stateful workspace.
 - **`/writing-for-agents`** is the reference for writing documents agents consume: skills, AGENTS.md, pointed-at docs.
 - **`/impeccable`** is for interface work: critique, redesign, polish, accessibility, responsive behavior and design-system capture. Reach for it when the problem is the UI, not the logic.
