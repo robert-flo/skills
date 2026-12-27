@@ -8,6 +8,7 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 
 - **[grill-me](./grill-me/SKILL.md)**: Get relentlessly interviewed about a plan or design until every branch of the design tree is resolved.
 - **[handoff](./handoff/SKILL.md)**: Compact the current conversation into a handoff document so another agent can continue the work.
+- **[ro-install-pkg](./ro-install-pkg/SKILL.md)**: Audit Arch/AUR package options from a URL, GitHub repo, or query, add to Chezmoi `packages.json`, install, fix Clavis Spotlight/Dock icons, and merge via PR.
 - **[ro-post-session-review](./ro-post-session-review/SKILL.md)**: At the end of a work session, critically review what changed, what is missing, ranked next steps, hindsight, and bold ideas, then ask what to do next.
 - **[ro-spawn-bot](./ro-spawn-bot/SKILL.md)**: Create a new Grok Bot from a `template.md` in a GitHub repo.
 - **[ro-spawn-lead](./ro-spawn-lead/SKILL.md)**: Create an Engineering Lead Grok Bot from `robert-flo/HR-ENGLEAD` `template.md`.

@@ -1,0 +1,5 @@
+interface:
+  display_name: "RO Install Pkg"
+  short_description: "Auditar e instalar paquetes Arch/AUR vía Chezmoi con fix de iconos Clavis y PR"
+policy:
+  allow_implicit_invocation: false
