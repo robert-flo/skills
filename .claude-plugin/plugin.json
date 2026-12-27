@@ -44,6 +44,7 @@
     "./skills/productivity/grill-me",
     "./skills/productivity/grilling",
     "./skills/productivity/handoff",
+    "./skills/productivity/ro-install-pkg",
     "./skills/productivity/ro-post-session-review",
     "./skills/productivity/ro-restate-goals",
     "./skills/productivity/ro-spawn-bot",
