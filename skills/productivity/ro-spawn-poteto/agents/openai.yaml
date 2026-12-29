@@ -1,0 +1,5 @@
+interface:
+  display_name: "Spawn Ingeniería poteto"
+  short_description: "Create an Ingeniería poteto Grok Bot"
+policy:
+  allow_implicit_invocation: false

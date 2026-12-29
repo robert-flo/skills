@@ -13,6 +13,7 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 - **[ro-spawn-bot](./ro-spawn-bot/SKILL.md)**: Create a new Grok Bot from a `template.md` in a GitHub repo.
 - **[ro-spawn-lead](./ro-spawn-lead/SKILL.md)**: Create an Engineering Lead Grok Bot from `robert-flo/HR-ENGLEAD` `template.md`.
 - **[ro-spawn-planeador](./ro-spawn-planeador/SKILL.md)**: Create a Planeador Grok Bot from `robert-flo/HR-ENGLEAD` `planeador-bot.md`.
+- **[ro-spawn-poteto](./ro-spawn-poteto/SKILL.md)**: Create an Ingeniería poteto Grok Bot from `robert-flo/HR-ENGLEAD` `poteto-bot.md`.
 - **[ro-to-memo](./ro-to-memo/SKILL.md)**: At the end of a session, gather its changes from evidence and write the memo entry in haku following its memos guide.
 - **[ro-to-note](./ro-to-note/SKILL.md)**: Turn a work session into a customer-facing guide or feature note in the haku vault.
 - **[ro-to-runbook](./ro-to-runbook/SKILL.md)**: Create or update a living architecture and operations runbook with Mermaid diagrams and MOCs in the haku vault.

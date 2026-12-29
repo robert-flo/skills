@@ -50,6 +50,7 @@
     "./skills/productivity/ro-spawn-bot",
     "./skills/productivity/ro-spawn-lead",
     "./skills/productivity/ro-spawn-planeador",
+    "./skills/productivity/ro-spawn-poteto",
     "./skills/productivity/ro-to-memo",
     "./skills/productivity/ro-to-note",
     "./skills/productivity/ro-to-runbook",
