@@ -14,7 +14,9 @@ You invoke this by typing `/ro-spawn-planeador`, and the agent won't reach for i
 | A Planeador, but you have not named the Subproyecto | `/ro-spawn-planeador`, then answer the one question |
 | A different bot template, or a path you still need to choose | [ro-spawn-bot](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-bot/SKILL.md) |
 | An Engineering Lead bot from the same repo | [ro-spawn-lead](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-lead/SKILL.md) |
+| A pine_bot from the same repo | [ro-spawn-pine](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-pine/SKILL.md) |
 | An Ingeniería poteto bot from the same repo | [ro-spawn-poteto](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-poteto/SKILL.md) |
+| A t3code_bot from the same repo | [ro-spawn-t3code](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-t3code/SKILL.md) |
 
 ## Filled path, named Subproyecto
 
@@ -40,4 +42,4 @@ No. The skill already uses `robert-flo/HR-ENGLEAD` `planeador-bot.md` on that re
 
 ## Where it fits
 
-`ro-spawn-planeador` is a **reach-for-it-anytime standalone**, a filled-in wrapper around [ro-spawn-bot](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-bot/SKILL.md). Its neighbours are [ro-spawn-lead](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-lead/SKILL.md) and [ro-spawn-poteto](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-poteto/SKILL.md), which do the same job for an Engineering Lead from `template.md` and an Ingeniería poteto from `poteto-bot.md`. For the complete map, consult [ask-matt](https://aihero.dev/skills-ask-matt).
+`ro-spawn-planeador` is a **reach-for-it-anytime standalone**, a filled-in wrapper around [ro-spawn-bot](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-bot/SKILL.md). Its neighbours are [ro-spawn-lead](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-lead/SKILL.md), [ro-spawn-pine](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-pine/SKILL.md), [ro-spawn-poteto](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-poteto/SKILL.md), and [ro-spawn-t3code](https://github.com/robert-flo/skills/blob/personal/skills/productivity/ro-spawn-t3code/SKILL.md), which do the same job for other templates in the same repo. For the complete map, consult [ask-matt](https://aihero.dev/skills-ask-matt).
