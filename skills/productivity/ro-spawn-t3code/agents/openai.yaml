@@ -1,0 +1,5 @@
+interface:
+  display_name: "Spawn t3code_bot"
+  short_description: "Create the t3code_bot Grok Bot"
+policy:
+  allow_implicit_invocation: false
